@@ -1,0 +1,22 @@
+@rootURL = http://localhost:5284
+
+GET {{rootURL}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{rootURL}}/api/books
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books/2
+Accept: application/json
+
+###
+POST {{rootURL}}/api/books
+Content-Type: application/json
+{
+  "title": "To Kill a Mockingbird 2",
+  "author": "Harper Lee",
+  "yearPublished": 1964
+}
